@@ -5,6 +5,27 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Agentique 3.4.1</title>
+      <description><![CDATA[
+<h3>Un agent par conversation</h3>
+<ul>
+<li>Choisissez Claude, GPT ou un modèle local depuis la zone de saisie. Le choix reste associé au fil.</li>
+<li>Retrouvez les conversations dans la fenêtre principale et ouvrez le terminal du projet sous le fil à la demande.</li>
+<li>Le verre dépoli s’étend sous les boutons de la fenêtre. La barre latérale affiche les titres sur deux lignes et indique l’agent utilisé.</li>
+<li>Renommez un projet dans Agentique sans changer le nom de son dossier sur le Mac.</li>
+</ul>
+<p>Le mode local nécessite Ollama et un modèle installé sur ce Mac.</p>
+      ]]></description>
+      <pubDate>Mon, 21 Dec 2026 21:55:20 GMT</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>3.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v3.4.1/Agentique-3.4.1.zip"
+                 sparkle:edSignature="KybeddQEJlXoJzBQ875xb4Y7WZDSuo1kAhGo2nXV0lnni8B08IlJ0zl5CF8gZ7J8yVBn0lFcl1zQArStiUBICA=="
+                 length="33333887"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Agentique 3.3.0</title>
       <description><![CDATA[
 <h3>Retrouvez vos conversations par projet</h3>
