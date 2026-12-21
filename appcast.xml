@@ -5,6 +5,26 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Agentique 3.5.0</title>
+      <description><![CDATA[
+<h3>Choisissez un modèle et personnalisez vos profils</h3>
+<ul>
+<li>Dans Réglages → Agents, choisissez votre modèle Claude ou GPT par défaut et gérez les modèles locaux avec Ollama.</li>
+<li>Dans Réglages → Profils, adaptez les consignes, le format et les documents de référence de 15 profils répartis dans 10 espaces.</li>
+<li>Essayez un profil dans une nouvelle conversation ou changez de modèle directement dans le fil.</li>
+</ul>
+<p>Les réglages et les références restent propres à chaque Mac.</p>
+      ]]></description>
+      <pubDate>Mon, 21 Dec 2026 22:55:59 GMT</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>3.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v3.5.0/Agentique-3.5.0.zip"
+                 sparkle:edSignature="tI9J5fa3zMb64R6WxNL+1yJchSP4FfvmXh2OlSHA+ToyG9rCK3POnLtP42ai7W+MPfb86mQ/qIsORkt+PMZPBg=="
+                 length="33769610"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Agentique 3.4.1</title>
       <description><![CDATA[
 <h3>Un agent par conversation</h3>
