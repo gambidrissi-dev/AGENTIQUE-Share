@@ -5,6 +5,27 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Agentique 3.3.0</title>
+      <description><![CDATA[
+<h3>Retrouvez vos conversations par projet</h3>
+<ul>
+<li>Épinglez un fil ou ouvrez plusieurs conversations en onglets. Agentique retrouve vos onglets et le dernier fil actif au lancement.</li>
+<li>Utilisez ⌘K pour rechercher un titre, un message ou une création.</li>
+<li>Glissez une conversation vers un autre projet en conservant ses brouillons et son historique.</li>
+<li>Passez en mode concentration avec ⇧⌘F. La barre latérale en verre dépoli respecte le réglage de transparence de macOS.</li>
+</ul>
+<p>Le mode local nécessite Ollama et un modèle installé sur ce Mac.</p>
+      ]]></description>
+      <pubDate>Mon, 21 Dec 2026 19:38:56 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>3.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v3.3.0/Agentique-3.3.0.zip"
+                 sparkle:edSignature="gON/3NNPmrKUS8R4nxaNpnDcDO8MBmo4O7mbsWCNS0ruI8NC9eWkDH3wUtXVWwy5X/A12T9BoVX5bRW/1CT4Dg=="
+                 length="33148599"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Agentique 3.2.0</title>
       <description><![CDATA[
 <h3>Un espace de création et une mémoire par projet</h3>
