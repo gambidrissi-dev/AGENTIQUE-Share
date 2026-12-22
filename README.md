@@ -10,7 +10,7 @@ Quand la recherche automatique est activée, Agentique propose les nouvelles ver
 
 ## iCloud et partage
 
-À partir de la 3.8, **Réglages → iCloud → Mes Mac** permet de synchroniser les projets, conversations, créations et profils via iCloud Drive. Activez cette option sur chaque Mac avec le même compte Apple. Avant activation, faites un clic droit sur les projets à exclure et cochez **Sur ce Mac uniquement**. Les fichiers des projets, les références et les fils du Hub restent locaux.
+À partir de la 3.8, **Réglages → iCloud → Mes Mac** permet de synchroniser les projets, conversations, créations et profils via iCloud Drive. Activez cette option sur chaque Mac avec le même compte Apple. Avant activation, faites un clic droit sur les projets à exclure et cochez **Sur ce Mac uniquement**. Les fichiers des projets et les références restent locaux. Dès qu’une source est jointe, le fil est exclu des prochains transferts iCloud et du partage collectif. Les anciennes copies restent en place.
 
 Gardez le dossier **Agentique personnel** privé. Pour partager une copie indépendante, utilisez **Avec le collectif** et un dossier iCloud Drive distinct réservé aux personnes invitées.
 

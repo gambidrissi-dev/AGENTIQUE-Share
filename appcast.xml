@@ -5,6 +5,26 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Agentique 3.9.0</title>
+      <description><![CDATA[
+<h3>Les sources du Collectif dans vos conversations</h3>
+<ul>
+<li>Dans Réglages → Connexions, choisissez les droits de Claude, GPT et des modèles locaux.</li>
+<li>Ouvrez Sources → Wiki pour consulter les fiches et repérer les liens à vérifier et les sections vides.</li>
+<li>Consultez le Hub, Studio, Atelier, Média, Trame et GitHub. Vérifiez les extraits avant de les transmettre.</li>
+</ul>
+<p>Les fils avec sources sont exclus des prochains transferts iCloud et du partage collectif. Les anciennes copies restent en place.</p>
+      ]]></description>
+      <pubDate>Tue, 22 Dec 2026 18:59:46 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>3.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v3.9.0/Agentique-3.9.0.zip"
+                 sparkle:edSignature="hUBACvBr1SI+KRSvozEkfg1TyAV/Eq6bHmSWnHvjYgyME/x8QSj0bbfdwpxkQajCrLt/ptcMh8s3WRwMtWcaCA=="
+                 length="34993943"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Agentique 3.8.0</title>
       <description><![CDATA[
 <h3>Retrouvez votre atelier sur vos Mac</h3>
