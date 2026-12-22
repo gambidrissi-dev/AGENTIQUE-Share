@@ -8,7 +8,15 @@ Un atelier macOS pour travailler avec Claude, GPT et des modèles locaux. Organi
 
 Quand la recherche automatique est activée, Agentique propose les nouvelles versions via [Sparkle](https://sparkle-project.org) et le [flux de mise à jour](appcast.xml). Chaque archive de l’application est signée. Selon les réglages du Mac, une confirmation peut être demandée pour l’installation.
 
-Les conversations et les préférences restent propres à chaque Mac. Pour utiliser le mode local, installez Ollama et un modèle sur la machine. Claude et GPT utilisent les outils en ligne de commande et les comptes configurés sur ce Mac.
+## iCloud et partage
+
+À partir de la 3.8, **Réglages → iCloud → Mes Mac** permet de synchroniser les projets, conversations, créations et profils via iCloud Drive. Activez cette option sur chaque Mac avec le même compte Apple. Avant activation, faites un clic droit sur les projets à exclure et cochez **Sur ce Mac uniquement**. Les fichiers des projets, les références et les fils du Hub restent locaux.
+
+Gardez le dossier **Agentique personnel** privé. Pour partager une copie indépendante, utilisez **Avec le collectif** et un dossier iCloud Drive distinct réservé aux personnes invitées.
+
+## Moteurs
+
+Pour utiliser le mode local, installez Ollama et un modèle sur la machine. Claude et GPT utilisent les outils en ligne de commande et les comptes configurés sur ce Mac.
 
 [Découvrir les autres applications et Vitrine](https://collectifcobalt.eu/apps/)
 

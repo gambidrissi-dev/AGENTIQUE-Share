@@ -5,6 +5,26 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Agentique 3.8.0</title>
+      <description><![CDATA[
+<h3>Retrouvez votre atelier sur vos Mac</h3>
+<ul>
+<li>Dans Réglages → iCloud, activez Mes Mac sur chaque Mac utilisant le même compte Apple. La synchronisation est facultative.</li>
+<li>Pour exclure un projet, choisissez Sur ce Mac uniquement par clic droit avant l’activation. Les fils du Hub restent locaux.</li>
+<li>Partagez une copie d’un projet, d’un fil ou d’un profil avec les membres invités dans un dossier iCloud Drive distinct.</li>
+</ul>
+<p>Ne partagez pas le dossier « Agentique personnel ». Vérifiez la réception sur le second Mac avant de poursuivre votre travail.</p>
+      ]]></description>
+      <pubDate>Tue, 22 Dec 2026 08:26:07 GMT</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>3.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v3.8.0/Agentique-3.8.0.zip"
+                 sparkle:edSignature="4YW/LxPZY6AXBPQ3Hx7yzWS9fALidpxfQvLnT3tSgyDbmR3masLO6Q8KlRFqycqEBKxzQin+0HgpVXfeJnFzCA=="
+                 length="34555661"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Agentique 3.5.0</title>
       <description><![CDATA[
 <h3>Choisissez un modèle et personnalisez vos profils</h3>
