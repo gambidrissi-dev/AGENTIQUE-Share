@@ -16,7 +16,7 @@ Gardez le dossier **Agentique personnel** privé. Pour partager une copie indép
 
 ## Moteurs
 
-Pour utiliser le mode local, installez Ollama et un modèle sur la machine. Claude et GPT utilisent les outils en ligne de commande et les comptes configurés sur ce Mac.
+Pour utiliser le mode local, installez Ollama et un modèle sur la machine. Claude et GPT utilisent les outils en ligne de commande et les comptes configurés sur ce Mac. Dans une nouvelle conversation, le contremaître choisit le moteur, le profil et les sources à chaque demande et affiche ses raisons. Hub, Studio, Atelier et Média sont réservés aux modèles locaux ; Claude et GPT peuvent lire le Wiki, Trame et GitHub.
 
 [Découvrir les autres applications et Vitrine](https://collectifcobalt.eu/apps/)
 

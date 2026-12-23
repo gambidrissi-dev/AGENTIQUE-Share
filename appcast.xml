@@ -5,6 +5,27 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Agentique 4.14.1</title>
+      <description><![CDATA[
+<h3>Un seul interlocuteur pour vos conversations</h3>
+<ul>
+<li>Écrivez votre demande : le contremaître choisit l’assistant, le profil et les sources, et affiche ses raisons sous le texte. Vous gardez la main à chaque envoi.</li>
+<li>Hub, Studio, Atelier et Média sont désormais réservés aux modèles locaux. Avec le contremaître, un message contenant un téléphone, un mail ou un IBAN reste aussi sur le Mac.</li>
+<li>Retrouvez dans les réponses les extraits lus, cherchez dans tout le texte du Wiki et confiez-lui des routines à relire.</li>
+<li>Avec un compte du Hub, ouvrez un espace partagé pour rédiger, relire et approuver un texte à plusieurs.</li>
+</ul>
+<p>Vos anciens fils gardent leurs réglages. Une copie exportée d’un espace partagé reste chez la personne qui l’a prise, même après le retrait de son accès.</p>
+      ]]></description>
+      <pubDate>Wed, 23 Dec 2026 09:44:12 GMT</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>4.14.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v4.14.1/Agentique-4.14.1.zip"
+                 sparkle:edSignature="HbEpB3t96OzntK3JT0bHziGfQyRPMLLIwRP6gJJ+T5iJs9YMy8QkC/oKqjry77CHYgXKX3J6OkFnqiCLMA58Dg=="
+                 length="37582971"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Agentique 3.9.0</title>
       <description><![CDATA[
 <h3>Les sources du Collectif dans vos conversations</h3>
