@@ -5,6 +5,24 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Version 5.0.0</title>
+      <description><![CDATA[
+<h3>Agentique 5.0.0 — un seul champ, du papier, et tout se range</h3>
+<p><b>Une question à l'ouverture.</b> « Qu'est-ce qu'on fait ? » : écris ta demande, Agentique trouve le bon projet et ouvre la conversation avec Claude, Codex ou l'IA locale. Le tri se fait sur ce Mac.</p>
+<p><b>Papier blanc, papier noir.</b> Un fond façon Canson à grain, clair ou sombre comme le Mac. Le choix est dans « Plus ».</p>
+<p><b>À toutes les tailles.</b> Les onglets, les textes et les conversations s'adaptent à la fenêtre, de la plus petite au grand écran.</p>
+<p><b>Rien n'est perdu.</b> L'écran d'avant reste accessible dans « Plus ».</p>
+      ]]></description>
+      <pubDate>Fri, 25 Dec 2026 03:22:22 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>5.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v5.0.0/Agentique-5.0.0.zip"
+                 sparkle:edSignature="L/kQe0OjBJSo02l5xikTX9YkAn3jgGwHAFmj45DxCmtgvL5/2OSu/zE/xV84QB4alm96SSw1HC/vvCNaV6gdDg=="
+                 length="38605909"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Agentique 4.15.2</title>
       <description>Conversations plus lisibles, surfaces en verre et mode sombre adouci. Le Wiki précise aussi quand son index manque.</description>
       <pubDate>Thu, 24 Dec 2026 21:51:22 GMT</pubDate>
