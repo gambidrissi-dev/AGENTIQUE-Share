@@ -5,6 +5,24 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Version 5.0.2</title>
+      <description><![CDATA[
+<h3>Agentique 5.0.2 — tes espaces, tes scripts et des réglages courts</h3>
+<p><b>Un bouton « Espaces ».</b> Il remplace les onglets : ouvre, crée, renomme, masque, ou pars d'un dossier existant. Glisse une plaque pour changer l'ordre.</p>
+<p><b>Des scripts prêts à l'emploi.</b> Tape « / » à l'accueil, choisis un script, écris le sujet. Ils sont rangés par espace du collectif, et tu peux importer un skill de Claude.</p>
+<p><b>Des réglages sur une page.</b> Ton compte du hub, ce que l'IA peut lire et l'apparence, sur papier Canson et verre fumé aux couleurs du hub. Le reste est derrière « Avancé ».</p>
+<p><b>Des boutons plus faciles à attraper.</b> Ils réagissent au passage de la souris et leur zone de clic est plus grande.</p>
+      ]]></description>
+      <pubDate>Mon, 28 Dec 2026 01:16:02 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>5.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v5.0.2/Agentique-5.0.2.zip"
+                 sparkle:edSignature="kAAYR7R+OiC9erWNeXBq6L13utdu2hd7FVw7DwF2PoPGiasDF2btFQZWWzLLA5aj+1QUTZ7yHJeNS4csQqJxAQ=="
+                 length="39021685"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 5.0.0</title>
       <description><![CDATA[
 <h3>Agentique 5.0.0 — un seul champ, du papier, et tout se range</h3>
