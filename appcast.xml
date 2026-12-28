@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Version 5.0.5</title>
+      <description><![CDATA[
+<h3>Agentique 5.0.5 — l'ancien écran retiré, et le hub au choix dans une conversation locale</h3>
+<p>L'« Écran d'avant », l'ancienne barre du haut et l'ancienne barre latérale quittent le code. « Utiliser le hub », dans les options d'une conversation avec l'IA locale, remplace l'entrée qui passait par l'ancien écran. Les vieux réglages et raccourcis disparus sont lus puis ignorés. Corrige les boutons de fenêtre dédoublés et le volet qui rétrécissait près du bord gauche.</p>
+      ]]></description>
+      <pubDate>Mon, 28 Dec 2026 21:01:58 +0000</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>5.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v5.0.5/Agentique-5.0.5.zip"
+                 sparkle:edSignature="9dS2o3TFFxY5MLX2zdk5yjNheEWHR/WbH1Xm71M+OQGaLtWEUYggMzGVb4eQQxzR9c6Kch+GoqtELR6//bROAQ=="
+                 length="37245424"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 5.0.4</title>
       <description><![CDATA[
 <h3>Agentique 5.0.4 — des modèles, et des scripts tirés de tes conversations</h3>
