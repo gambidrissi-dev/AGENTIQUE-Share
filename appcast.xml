@@ -5,6 +5,23 @@
     <link>https://github.com/gambidrissi-dev/AGENTIQUE-Share</link>
     <description>Mises à jour de Agentique</description>
     <item>
+      <title>Version 5.0.4</title>
+      <description><![CDATA[
+<h3>Agentique 5.0.4 — des modèles, et des scripts tirés de tes conversations</h3>
+<p><b>Un modèle par script.</b> Choisis un fichier de départ : l'IA garde sa structure et travaille dans une copie. Les modèles sont de vrais fichiers, dans Documents › Agentique › Modèles.</p>
+<p><b>En faire un script.</b> Dans les options d'une conversation réussie, l'IA rédige le brouillon, tu relis et tu enregistres. Une conversation locale donne un script local.</p>
+<p><b>Un seul dossier.</b> « Projets Agentique » devient « Agentique » au premier lancement. Un raccourci masqué garde les anciennes conversations en état de marche.</p>
+      ]]></description>
+      <pubDate>Mon, 28 Dec 2026 19:28:56 +0000</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>5.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/AGENTIQUE-Share/releases/download/v5.0.4/Agentique-5.0.4.zip"
+                 sparkle:edSignature="XpTMYG5m3bgcChzz1F4II6k7/dZ8r2ZPeP4g9okJChbra0gCYxdLyQtHjOYWpJwYA2pghh6NhRw34r+j/KwMAg=="
+                 length="39231401"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 5.0.3</title>
       <description><![CDATA[
 <h3>Agentique 5.0.3 — chaque espace a sa couleur</h3>
